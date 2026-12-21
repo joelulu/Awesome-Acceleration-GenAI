@@ -100,6 +100,7 @@ A curated list of awesome papers on **acceleration techniques** for Generative A
 
 - **Inference-Time Scaling for Diffusion Models beyond Scaling Denoising Steps**, *CVPR 2025* [[Paper](https://arxiv.org/pdf/2501.09732)]  
 - **Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding**, *arXiv 2025* [[Paper](https://arxiv.org/abs/2505.22618)] [[Code](https://github.com/NVlabs/Fast-dLLM)]  
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ---
 
